@@ -31,7 +31,7 @@ func (s *ETAService) getAdjustedSpeed(currentTime time.Time, zone string) float6
 
 	hour := currentTime.Hour()
 
-	if hour > 11 && hour < 13 {
+	if hour >= 11 && hour < 13 {
 		speed *= 0.7
 	} else if hour > 17 && hour < 19 {
 		speed *= 0.75
